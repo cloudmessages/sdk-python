@@ -1,0 +1,15 @@
+{
+  "specversion": "0.1",
+  "id": "qry-2222",
+  "source": "urn:app:customer-portal",
+  "type": "com.cloudmessages.query",
+  "time": "2026-04-06T11:59:00Z",
+  "queryname": "GetCustomerById",
+  "target": "urn:service:customer-read-model",
+  "responsemode": "sync",
+  "correlationid": "corr-789",
+  "requestid": "req-123",
+  "data": {
+    "customerId": "cust-1001"
+  }
+}
